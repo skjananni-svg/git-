@@ -1,4 +1,4 @@
-console.log("Welcome to Git playlist");
-for(var i=0; i<5; i++){
-    console.log("Jananni");
+console.log("Welcome to Git Course");
+for (let i = 0; i < 5; i++) {
+    console.log("Jan");
 }
